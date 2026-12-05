@@ -1,11 +1,11 @@
 {
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMFF1UVJlQUtCN2kya3l2cFc4M3pZS0lJckV5S0l0MGlnd2NWdC9QVlBjNXFqYVRaQk1wYU9iL2x1aVZ6RGhrT0Q3aHR5eEhMRjdBVjJpWDROcWVJakozMU5ZNHpPaFFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0MzI3MjU2CWZpbGU6VG90ZW0gUHJlbm90YXppb25pXzEuMy40X3g2NC1zZXR1cC5leGUKRFF0VHc4OHdjS2FxNHNzQ05UeHRJamRWM2ZBOVMwLzQwazAwUVA2ZHdQWElQMzRnM2pPNkFJQkcwRmJRc0RHbS9rZm9NUXBXT01mKytraCtObEhvQXc9PQo=",
-                                             "url":  "https://github.com/PaoloViero/totem-prenotazioni-releases/releases/download/v1.3.4/Totem.Prenotazioni_1.3.4_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMFF1UVJlQUtCN2hibUZOZkJCU3EvSjNCaTZmTVpFUmZ3ckplVEh4NkhqSDVlaEh6Rm5NUGZnN1NtVkw0R1hQejE1dy84bGRNRW54SHZYTk51R3hkY2wxdWpNTG9Hd2dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDEyOTcyCWZpbGU6VG90ZW0gUHJlbm90YXppb25pXzEuMy41X3g2NC1zZXR1cC5leGUKamd0UE10NjFxMHNpWHRPSXUzaDk5bEcwSWxZYUw3czFiQkE1d2dDT3dyMHNBYW1YamkxdXJEWWhtbEhzQU5MV2RJZlBXeGxmRVUyQ0ZPeVE0RlByQkE9PQo=",
+                                             "url":  "https://github.com/PaoloViero/totem-prenotazioni-releases/releases/download/v1.3.5/Totem.Prenotazioni_1.3.5_x64-setup.exe"
                                          }
                   },
-    "pub_date":  "2026-11-10T16:21:59Z",
-    "version":  "1.3.4",
-    "notes":  "Aggiornamento Totem Prenotazioni versione 1.3.4."
+    "pub_date":  "2026-12-05T07:54:37Z",
+    "version":  "1.3.5",
+    "notes":  "Aggiornamento Totem Prenotazioni versione 1.3.5."
 }
